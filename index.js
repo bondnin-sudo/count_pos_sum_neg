@@ -1,5 +1,5 @@
 function countPositivesSumNegatives(input) {
-  if (input.length === 0) {
+  if (input === null || input.length === 0) {
     return [];
   }
   let pos = 0
